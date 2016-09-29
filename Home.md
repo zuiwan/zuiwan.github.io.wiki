@@ -22,9 +22,11 @@ Welcome to the zuiwan wiki!
   * 注册github,并学会git和GitHub的使用,有余力可以利用GitHub搭建静态网站
   * 完成[百度前端题目][4]前五项任务,下次培训之前完成
   * 编辑器推荐:sublime,atom
+  * [资源推荐][5]
 
 
   [1]: http://so.uigreat.com/
   [2]: http://zuiwan.github.io/UIdesign.html
   [3]: https://www.zhihu.com/question/41392327#answer-32557562
   [4]: http://ife.baidu.com/task/all
+  [5]: http://www.cnblogs.com/hyperz/p/4866526.html
